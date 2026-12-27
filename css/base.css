@@ -56,6 +56,9 @@ nav a:hover, nav button:hover { text-decoration: underline; text-decoration-thic
 
 .foot { padding: 40px var(--gutter) 48px; display: grid; grid-template-columns: 1fr 1fr; gap: 12px 5vw; color: var(--soft); font-size: 15px; }
 .foot p { max-width: 58ch; }
+.foot .by { grid-column: 1 / -1; max-width: none; margin-bottom: 20px; color: var(--ink); font-size: clamp(26px, 3.6vw, 52px); line-height: 1.1; font-weight: 700; font-stretch: 78%; }
+.by a { text-decoration-thickness: 3px; text-decoration-color: var(--red); display: inline-block; padding-block: 6px; }
+.by a:hover { text-decoration-color: currentColor; }
 
 /* Dock: always at hand, because everything on the page answers to it. */
 .dock {

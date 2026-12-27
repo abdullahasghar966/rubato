@@ -40,3 +40,5 @@ npm test
 | Starter takes | `js/core/takes.js` | Synthesised from lognormal speed bursts, a standard model of arm movement |
 
 No libraries. WebGL 2 with a flat canvas fallback, light and dark themes, and `prefers-reduced-motion` respected. The typeface is [Science Gothic](https://fonts.google.com/specimen/Science+Gothic), loaded from Google Fonts.
+
+Designed and built by [Abdullah Asghar](https://github.com/abdullahasghar966).
