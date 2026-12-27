@@ -1,0 +1,11 @@
+{
+  "name": "rubato",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Perform a motion by hand. Ship it as an easing curve.",
+  "scripts": {
+    "start": "node serve.mjs",
+    "test": "node --test"
+  }
+}
